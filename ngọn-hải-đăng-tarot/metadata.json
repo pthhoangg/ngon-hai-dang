@@ -1,0 +1,8 @@
+{
+  "name": "Ngọn Hải Đăng Tarot",
+  "description": "A mystical and premium Tarot booking and reading platform with a glassmorphism aesthetic.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
